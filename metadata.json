@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Digital Marketing Audit Tool",
+  "description": "Analyse websites for SEO, content quality, technical health, keyword opportunities, competitor gaps, AEO, and GEO with actionable AI-powered recommendations and downloadable PDF/CSV reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
